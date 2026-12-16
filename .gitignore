@@ -1,0 +1,10 @@
+*
+!.gitignore
+!README.md
+!requirements.txt
+!install.py
+!starfall.py
+!test_install.py
+!patch/
+!patch/Patch.cs
+!patch/Starfall.csproj

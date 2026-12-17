@@ -56,6 +56,40 @@ The patch uses a small binary difference file to update your own copy of `Assemb
 
 If Steam updates the game, the patch may need updating too. If the script reports an unsupported version, don't force it. You can still play the map in one session. If you need to restore the original game files without a backup, Steam's **Verify integrity of game files** can also remove other mods.
 
+## Create your own level with AI
+
+Copy this prompt into ChatGPT or another AI that can run Python and return files. Replace the bracketed text with your idea. If the AI can't open the link, download the [original map generator](https://github.com/cds879/10m-pixels-level/blob/3b304fb02a8914e056fc48652bb0c0e4d3adbdc4/starfall.py) and attach it to your chat. The generator uses NumPy and Pillow. Players only need the finished map folder.
+
+```text
+Build a playable, original level for the Steam game 10 Million Pixels.
+
+Theme: [an underwater city with a lighthouse, a giant octopus, a shipwreck and coral gardens]
+Difficulty: [easy near spawn, with tougher terrain toward the edges]
+
+Use this Python level generator as your starting point:
+https://github.com/cds879/10m-pixels-level/blob/3b304fb02a8914e056fc48652bb0c0e4d3adbdc4/starfall.py
+
+Give the map a name and design a new layout around my theme. Draw the artwork
+with permanent white pixels so it remains visible after clearing. Give every
+enclosed shape at least one wide opening so balls can reach the inside.
+
+Keep the generator's save format, world metadata and solid starting area so
+the game runs its opening sequence. Include exactly 10,000,000 breakable pixels,
+excluding permanent walls. Preserve the 269 upgrade pickups, 80 silver-ball
+rewards and 15 uniquely numbered silver pixels. Put several silver pixels near
+spawn and leave gold placement to the game on first load.
+
+Run the generator in a new folder. Check connectivity from spawn, including
+the 11-by-11 clearance test. Read the saved regions back, verify the tile and
+pickup counts, and fix any failures. Tell me which tests you actually ran.
+
+Return a ZIP with the ready-to-copy map folder, a full-map preview that hides
+pickup locations, the editable Python generator and Windows installation steps.
+Leave my existing saves and game files untouched.
+```
+
+**Install your custom map manually.** Follow [Install manually](#install-manually) using your new map folder in place of **Starfall**. The Python installer's option 1 checks for the exact Starfall files and will reject a different layout. The optional patch recognizes Starfall's world settings, so changing those settings may prevent it from working.
+
 ---
 
 Starfall is an unofficial community project. This project was made purely with ChatGPT Astra Light. ChatGPT generated the name **Starfall** and the complete layout of the custom map.

@@ -1,0 +1,5 @@
+*.dat binary
+*.delta binary
+test_starfall.py export-ignore
+.gitignore export-ignore
+.gitattributes export-ignore

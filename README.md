@@ -16,6 +16,8 @@ A new map with **10 million breakable pixels**. Clear the sky to uncover a rocke
 
 </details>
 
+Want to build or customize the map? The [optional level generator](#optional-level-generator) is included in the ZIP. Players can skip it.
+
 ## Choose how to install the map
 
 Close the game and let Steam Cloud finish syncing. **Choose just one method.**
@@ -68,9 +70,24 @@ The patch uses a small binary difference file to update your own copy of `Assemb
 
 If Steam updates the game, the patch may need updating too. If the script reports an unsupported version, don't force it. You can still play the map in one session. If you need to restore the original game files without a backup, Steam's **Verify integrity of game files** can also remove other mods.
 
+## Optional level generator
+
+The [original Starfall generator](generator/generate.py) builds the same layout each time. To design a different level, edit a copy of the script or use the [AI prompt below](#create-your-own-level-with-ai). Only the generator needs NumPy and Pillow. The installer still runs with Python alone.
+
+Install Python 3.12 for Windows. Open Terminal in the extracted folder containing **Starfall.py** and run these commands one at a time.
+
+```powershell
+py -3.12 -m pip install -r generator\requirements.txt
+py -3.12 generator\generate.py MyStarfall
+```
+
+The script checks the pixel count and whether the playable area connects to the starting point. It writes the map to a new **MyStarfall** folder and leaves your saves alone. Choose a new folder name each time.
+
+To play your build, follow [Install manually](#install-manually) using **MyStarfall** in place of **Starfall**. Use an empty slot. The automatic installer verifies the bundled map and rejects modified files.
+
 ## Create your own level with AI
 
-Copy this prompt into ChatGPT or another AI that can run Python and return files. Replace the bracketed text with your idea. If the AI can't open the link, download the [original map generator](https://github.com/cds879/10m-pixels-level/blob/3b304fb02a8914e056fc48652bb0c0e4d3adbdc4/starfall.py) and attach it to your chat. The generator uses NumPy and Pillow. Players only need the finished map folder.
+Copy this prompt into ChatGPT or another AI that can run Python and return files. Replace the bracketed text with your idea. If the AI can't open the link, download the [original map generator](generator/generate.py) and attach it to your chat. The generator uses NumPy and Pillow. Players only need the finished map folder.
 
 ```text
 Build a playable, original level for the Steam game 10 Million Pixels.
@@ -79,7 +96,7 @@ Theme: [an underwater city with a lighthouse, a giant octopus, a shipwreck and c
 Difficulty: [easy near spawn, with tougher terrain toward the edges]
 
 Use this Python level generator as your starting point:
-https://github.com/cds879/10m-pixels-level/blob/3b304fb02a8914e056fc48652bb0c0e4d3adbdc4/starfall.py
+https://github.com/cds879/10m-pixels-level/blob/main/generator/generate.py
 
 Give the map a name and design a new layout around my theme. Draw the artwork
 with permanent white pixels so it remains visible after clearing. Give every

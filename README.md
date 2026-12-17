@@ -4,6 +4,18 @@ A new map with **10 million breakable pixels**. Clear the sky to uncover a rocke
 
 **[Download Starfall for Windows](https://github.com/cds879/10m-pixels-level/archive/refs/heads/main.zip)** · Right-click the ZIP and choose **Extract All**.
 
+![Early Starfall gameplay with four ball types and glowing pickups around the starting area](previews/gameplay.webp)
+
+**Starfall — Early gameplay**<br>
+*12,225 of 10,000,000 pixels cleared. Discover hidden artwork as you progress.*
+
+<details>
+<summary>Spoiler — Reveal Full Map</summary>
+
+![Full Starfall map showing the compass rose and surrounding celestial artwork](previews/full-map.png)
+
+</details>
+
 ## Choose how to install the map
 
 Close the game and let Steam Cloud finish syncing. **Choose just one method.**

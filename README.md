@@ -49,4 +49,4 @@ If Steam updates the game, the patch may need updating too. If the script report
 
 ---
 
-Starfall is an unofficial community project. This project was made purely with ChatGPT Astra Light.
+Starfall is an unofficial community project. This project was made purely with ChatGPT Astra Light. ChatGPT generated the name **Starfall** and the complete layout of the custom map.
